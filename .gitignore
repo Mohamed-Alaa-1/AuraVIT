@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pth
+*.log
+checkpoints*/
+processed-NSCLC-Radiomics/
+*.json
+*.png
+.idea/
+.vscode/
+.DS_Store
+GEMINI.md
