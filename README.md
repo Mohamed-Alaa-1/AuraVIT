@@ -1,4 +1,4 @@
-# LungSeg Federated Learning Framework
+# AuraViT Federated Learning Framework
 
 A professional, modular framework for Federated Learning (FL) in medical image segmentation, featuring the **AuraViT** family of models. This repository implements centralized training, standard robust FL, Federated Ensemble Learning, and Federated Transfer Learning.
 
